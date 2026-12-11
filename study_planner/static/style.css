@@ -1,0 +1,93 @@
+:root {
+  --bg: #f6f7fb;
+  --card: #ffffff;
+  --text: #1f2330;
+  --muted: #6b7183;
+  --accent: #3b5bdb;
+  --learn: #3b5bdb;
+  --practice: #2b8a3e;
+  --review: #c2410c;
+  --border: #e3e6ef;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+}
+
+header a { color: var(--text); text-decoration: none; margin-left: 1rem; }
+.brand { font-weight: 700; margin-left: 0; }
+
+main { max-width: 900px; margin: 2rem auto; padding: 0 1rem; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+h2, h3 { margin-top: 0; }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 0.5rem; border-bottom: 1px solid var(--border); }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 0.75rem;
+  align-items: end;
+}
+.grid .wide { grid-column: 1 / -1; }
+
+label { display: flex; flex-direction: column; font-size: 0.9rem; color: var(--muted); }
+input, select { margin-top: 0.25rem; padding: 0.5rem; border: 1px solid var(--border); border-radius: 6px; font: inherit; }
+
+button, .button {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.55rem 1rem;
+  font: inherit;
+  cursor: pointer;
+  text-decoration: none;
+}
+button.link { background: none; color: var(--muted); padding: 0; text-decoration: underline; }
+
+.muted { color: var(--muted); }
+.flash { background: #e7f5ff; border: 1px solid #a5d8ff; padding: 0.6rem 1rem; border-radius: 6px; }
+.warning { background: #fff4e6; border: 1px solid #ffc078; padding: 0.6rem 1rem; border-radius: 6px; }
+
+.level { font-weight: 600; }
+.level-4, .level-5 { color: var(--review); }
+
+.session { border-left: 4px solid var(--border); padding: 0.4rem 0 0.4rem 0.9rem; margin: 0.6rem 0; }
+.session.learn { border-color: var(--learn); }
+.session.practice { border-color: var(--practice); }
+.session.review { border-color: var(--review); }
+.session ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
+
+.tag {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  margin-right: 0.4rem;
+}

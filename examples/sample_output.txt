@@ -1,0 +1,38 @@
+
+Friday 11 December 2026
+  [learn   ] Linear Algebra: Vectors (50 min)
+      - Read or watch a lesson on Vectors and write a one-paragraph summary.
+      - Write down the 3 most important ideas in Vectors and one example of each.
+      - Explain Vectors out loud as if teaching a friend, then note what was unclear.
+  [learn   ] Calculus: Limits (50 min)
+      - Read or watch a lesson on Limits and write a one-paragraph summary.
+      - Write down the 3 most important ideas in Limits and one example of each.
+      - Explain Limits out loud as if teaching a friend, then note what was unclear.
+
+Saturday 12 December 2026
+  [learn   ] Python Programming: Loops (50 min)
+      - Read or watch a lesson on Loops and write a one-paragraph summary.
+      - Write down the 3 most important ideas in Loops and one example of each.
+
+Sunday 13 December 2026
+  [practice] Linear Algebra: Vectors (50 min)
+      - Solve 3 exercises on Vectors, starting with the easiest.
+      - Redo one Vectors exercise you got wrong before, without looking at the answer.
+      - Make 5 flashcards for Vectors and test yourself twice.
+  [practice] Calculus: Limits (50 min)
+      - Solve 3 exercises on Limits, starting with the easiest.
+      - Redo one Limits exercise you got wrong before, without looking at the answer.
+      - Make 5 flashcards for Limits and test yourself twice.
+  [learn   ] Python Programming: Functions (50 min)
+      - Read or watch a lesson on Functions and write a one-paragraph summary.
+      - Write down the 3 most important ideas in Functions and one example of each.
+
+Tuesday 15 December 2026
+  [learn   ] Linear Algebra: Matrices (50 min)
+      - Read or watch a lesson on Matrices and write a one-paragraph summary.
+      - Write down the 3 most important ideas in Matrices and one example of each.
+      - Explain Matrices out loud as if teaching a friend, then note what was unclear.
+
+... 17 more day(s). Use --days 0 to see everything.
+
+Total: 26 sessions over 21 days.

@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block title %}My plan · Study Planner{% endblock %}
+{% block content %}
+<section class="card">
+  <h2>Your study plan</h2>
+  <p class="muted">
+    {{ plan.sessions | length }} sessions over {{ days | length }} days.
+    {% if use_ai %}Exercises written by Claude.{% else %}Built-in exercises.{% endif %}
+  </p>
+  <p>
+    <a class="button" href="{{ url_for('download_calendar') }}">Download calendar (.ics)</a>
+    {% if use_ai %}
+      <a href="{{ url_for('show_plan') }}">Use built-in exercises</a>
+    {% else %}
+      <a href="{{ url_for('show_plan', ai=1) }}">Write exercises with Claude</a>
+    {% endif %}
+  </p>
+  {% for warning in plan.warnings() %}<p class="warning">{{ warning }}</p>{% endfor %}
+</section>
+
+{% for day, sessions in days.items() %}
+<section class="card day">
+  <h3>{{ day.strftime('%A %d %B') }}</h3>
+  {% for session in sessions %}
+  <div class="session {{ session.kind }}">
+    <div class="session-head">
+      <span class="tag">{{ session.kind }}</span>
+      <strong>{{ session.subject }}</strong> · {{ session.topic }}
+      <span class="muted">{{ session.minutes }} min</span>
+    </div>
+    <ul>{% for exercise in session.exercises %}<li>{{ exercise }}</li>{% endfor %}</ul>
+  </div>
+  {% endfor %}
+</section>
+{% else %}
+<p class="muted">Nothing to plan yet. <a href="{{ url_for('index') }}">Add a subject</a> first.</p>
+{% endfor %}
+{% endblock %}

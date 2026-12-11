@@ -1,0 +1,48 @@
+{
+  "subjects": [
+    {
+      "name": "Linear Algebra",
+      "difficulty": 4,
+      "exam_date": "2027-01-01",
+      "topics": [
+        "Vectors",
+        "Matrices",
+        "Determinants",
+        "Eigenvalues"
+      ]
+    },
+    {
+      "name": "Python Programming",
+      "difficulty": 2,
+      "exam_date": "2026-12-25",
+      "topics": [
+        "Loops",
+        "Functions",
+        "Lists and dictionaries",
+        "Files"
+      ]
+    },
+    {
+      "name": "Calculus",
+      "difficulty": 5,
+      "exam_date": "2027-01-08",
+      "topics": [
+        "Limits",
+        "Derivatives",
+        "Integrals"
+      ]
+    }
+  ],
+  "availability": {
+    "minutes_per_weekday": {
+      "0": 120,
+      "1": 120,
+      "2": 120,
+      "3": 120,
+      "4": 120,
+      "5": 180,
+      "6": 180
+    },
+    "session_minutes": 50
+  }
+}

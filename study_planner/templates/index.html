@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card">
+  <h2>Your subjects</h2>
+  {% if subjects %}
+  <table>
+    <thead><tr><th>Subject</th><th>Difficulty</th><th>Exam</th><th>Topics</th><th></th></tr></thead>
+    <tbody>
+    {% for s in subjects %}
+      <tr>
+        <td>{{ s.name }}</td>
+        <td><span class="level level-{{ s.difficulty }}">{{ s.difficulty }}/5</span></td>
+        <td>{{ s.exam_date.strftime('%d %b %Y') }}</td>
+        <td>{{ s.topics | join(', ') or '—' }}</td>
+        <td>
+          <form method="post" action="{{ url_for('delete_subject') }}">
+            <input type="hidden" name="name" value="{{ s.name }}">
+            <button class="link" type="submit">Remove</button>
+          </form>
+        </td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  <p><a class="button" href="{{ url_for('show_plan') }}">Make my plan</a></p>
+  {% else %}
+  <p class="muted">No subjects yet. Add your first one below.</p>
+  {% endif %}
+</section>
+
+<section class="card">
+  <h2>Add a subject</h2>
+  <form method="post" action="{{ url_for('add_subject') }}" class="grid">
+    <label>Name <input name="name" required placeholder="Linear Algebra"></label>
+    <label>Difficulty
+      <select name="difficulty">
+        {% for level in range(1, 6) %}
+        <option value="{{ level }}" {% if level == 3 %}selected{% endif %}>{{ level }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <label>Exam date <input type="date" name="exam_date" required></label>
+    <label class="wide">Topics (separated by commas)
+      <input name="topics" placeholder="Vectors, Matrices, Determinants">
+    </label>
+    <button type="submit">Save subject</button>
+  </form>
+</section>
+
+<section class="card">
+  <h2>When can you study?</h2>
+  <form method="post" action="{{ url_for('save_settings') }}" class="grid">
+    {% for number, name in weekdays %}
+    <label>{{ name }} (minutes)
+      <input type="number" min="0" step="10" name="day{{ number }}"
+             value="{{ availability.minutes_per_weekday.get(number, 0) }}">
+    </label>
+    {% endfor %}
+    <label>One session (minutes)
+      <input type="number" min="10" step="5" name="session_minutes"
+             value="{{ availability.session_minutes }}">
+    </label>
+    <button type="submit">Save hours</button>
+  </form>
+</section>
+{% endblock %}
