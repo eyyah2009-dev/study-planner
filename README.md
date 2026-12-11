@@ -2,7 +2,7 @@
 
 ![Tests](https://github.com/eyyah2009-dev/study-planner/actions/workflows/tests.yml/badge.svg)
 
-<img width="800" alt="Study Planner website" src="https://github.com/user-attachments/assets/4ac1d550-b0bf-4ef4-96c7-3a3b81103e12" />
+<img width="920" height="539" alt="Screenshot 2026-12-11 100128" src="https://github.com/user-attachments/assets/7cfa9681-3088-4bba-abec-adf0bc4821e4" />
 
 
 A Python app that turns your subjects, exam dates and free time into a day-by-day
