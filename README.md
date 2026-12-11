@@ -1,6 +1,6 @@
 # Study Planner
 
-![Tests](https://github.com/YOUR-USERNAME/study-planner/actions/workflows/tests.yml/badge.svg)
+![Tests](https://github.com/eyyah2009-dev/study-planner/actions/workflows/tests.yml/badge.svg)
 
 A Python app that turns your subjects, exam dates and free time into a day-by-day
 study plan. Harder subjects get more practice, the work is spread evenly until each
