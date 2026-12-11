@@ -27,7 +27,7 @@ the AI isn't reachable, the app falls back to the templates instead of crashing.
 You need Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/study-planner.git
+git clone https://github.com/eyyah2009-dev/study-planner.git
 cd study-planner
 python -m venv .venv
 # Windows:          .venv\Scripts\activate
