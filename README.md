@@ -170,10 +170,9 @@ examples/             sample data and output
 
 ## What I learned
 
-<!-- Write this section yourself, in your own words. Some questions to answer:
-     - What was the hardest bug or design decision, and how did you solve it?
-     - What did writing tests teach you about your own code?
-     - What would you do differently next time? -->
+- Spreading the work out is the hard part of planning. Each subject earns a small "credit" every day (tasks left ÷ study days left), so the work isn't crammed into the first week.
+- Tests are most useful when they check real rules, like "no session after the exam" and "subjects are mixed within a day".
+- An AI feature needs a backup. If Claude can't be reached, the app uses its own exercise templates instead of crashing.
 
 ## Next steps
 
